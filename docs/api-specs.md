@@ -1,6 +1,6 @@
 | Service | Base Path | Version | Older Versions |
 | ----| ---- | ---- | ---- |
-| API Gateway | `/` | [1.7.1](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/api-gateway/1.7.1/openapi.yaml) | [older versions](https://swagger.extrahorizon.com/listing/?service=api-gateway) |
+| API Gateway | `/` | [1.7.2](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/api-gateway/1.7.2/openapi.yaml) | [older versions](https://swagger.extrahorizon.com/listing/?service=api-gateway) |
 | Authentication Service | `/auth/v2` | [2.3.1](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/auth-service/2.3.1/openapi.yaml) | [older versions](https://swagger.extrahorizon.com/listing/?service=auth-service) |
 | Configurations Service | `/configurations/v2` | [2.0.5](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/configurations-service/2.0.5/openapi.yaml) | [older versions](https://swagger.extrahorizon.com/listing/?service=configurations-service) |
 | Data Service | `/data/v1` | [1.4.1](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/data-service/1.4.1/openapi.yaml) | [older versions](https://swagger.extrahorizon.com/listing/?service=data-service) |

@@ -1,6 +1,19 @@
 
-## Authentication Service 2.3.1 (2026-11-05)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/access-management/auth-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/auth-service/2.3.1/openapi.yaml)
+## API Gateway 1.7.2 (2026-12-02)
+[Documentation](https://docs.extrahorizon.com/) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/api-gateway/1.7.2/openapi.yaml)
+
+<details>
+<summary>Release Notes</summary>
+
+**⚒️ Improvements**
+
+- **Internal stability improvements**
+
+</details>
+
+
+## Files Service 1.1.1 (2026-11-05)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/manage-data/file-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/files-service/1.1.1/openapi.yaml)
 
 <details>
 <summary>Release Notes</summary>
@@ -64,8 +77,8 @@
 </details>
 
 
-## Files Service 1.1.1 (2026-11-05)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/manage-data/file-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/files-service/1.1.1/openapi.yaml)
+## Authentication Service 2.3.1 (2026-11-05)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/access-management/auth-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/auth-service/2.3.1/openapi.yaml)
 
 <details>
 <summary>Release Notes</summary>
@@ -564,8 +577,8 @@
 </details>
 
 
-## Template Service 1.0.16 (2025-05-20)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/template-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/templates-service/1.0.16/openapi.yaml)
+## Reports Service 1.0.14 (2025-05-20)
+[Documentation](https://docs.extrahorizon.com/) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/reports-service/1.0.14/openapi.yaml)
 
 <details>
 <summary>Release Notes</summary>
@@ -581,8 +594,7 @@
 
 **🐞 Bugs Fixed**
 - The `ne` RQL operator now works correctly as a “not equals”
-- Querying on field or `schema.field` keys ending with `_id` now works
-- `POST` and `PUT` requests with an empty request body return the correct error
+- Reports are still generated for deleted users when the prescription ends
 
 </details>
 
@@ -690,8 +702,23 @@
 </details>
 
 
-## Reports Service 1.0.14 (2025-05-20)
-[Documentation](https://docs.extrahorizon.com/) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/reports-service/1.0.14/openapi.yaml)
+## Events Service 1.2.2 (2025-05-20)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/automation/event-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/events-service/1.2.2/openapi.yaml)
+
+<details>
+<summary>Release Notes</summary>
+
+**⚒️ Improvements**
+
+- **Improved support for future database security mechanisms**
+
+
+
+</details>
+
+
+## Template Service 1.0.16 (2025-05-20)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/template-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/templates-service/1.0.16/openapi.yaml)
 
 <details>
 <summary>Release Notes</summary>
@@ -707,22 +734,8 @@
 
 **🐞 Bugs Fixed**
 - The `ne` RQL operator now works correctly as a “not equals”
-- Reports are still generated for deleted users when the prescription ends
-
-</details>
-
-
-## Events Service 1.2.2 (2025-05-20)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/automation/event-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/events-service/1.2.2/openapi.yaml)
-
-<details>
-<summary>Release Notes</summary>
-
-**⚒️ Improvements**
-
-- **Improved support for future database security mechanisms**
-
-
+- Querying on field or `schema.field` keys ending with `_id` now works
+- `POST` and `PUT` requests with an empty request body return the correct error
 
 </details>
 
@@ -1615,6 +1628,18 @@
 </details>
 
 
+## Payments Service 1.3.2 (2022-09-15)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/payments-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/payments-service/1.3.2/openapi.yaml)
+
+<details>
+<summary>Release Notes</summary>
+
+**⚒️ Improvements**
+- Increased the stability of the service:
+  - Service discovery is now based on DNS and more reliable.
+</details>
+
+
 ## Data Service 1.1.1 (2022-09-15)
 [Documentation](https://docs.extrahorizon.com/extrahorizon/services/manage-data/data-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/data-service/1.1.1/openapi.yaml)
 
@@ -1629,18 +1654,6 @@
 
 ## Dispatchers Service 1.0.5 (2022-09-15)
 [Documentation](https://docs.extrahorizon.com/extrahorizon/services/automation/dispatchers-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/dispatchers-service/1.0.5/openapi.yaml)
-
-<details>
-<summary>Release Notes</summary>
-
-**⚒️ Improvements**
-- Increased the stability of the service:
-  - Service discovery is now based on DNS and more reliable.
-</details>
-
-
-## Payments Service 1.3.2 (2022-09-15)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/payments-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/payments-service/1.3.2/openapi.yaml)
 
 <details>
 <summary>Release Notes</summary>
@@ -1741,17 +1754,6 @@
 </details>
 
 
-## Configurations Service 2.0.3 (2022-06-28)
-[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/configurations-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/configurations-service/2.0.3/openapi.yaml)
-
-<details>
-<summary>Release Notes</summary>
-
-**⚒️ Improvements**
-* Internal improvements that make the service less dependent on changes in other services.
-</details>
-
-
 ## Localizations Service 1.1.7 (2022-06-28)
 [Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/localizations-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/localizations-service/1.1.7/openapi.yaml)
 
@@ -1767,6 +1769,17 @@
 
 **🚨 Deprecation Warnings**
 * `GET /languages` is now deprecated
+</details>
+
+
+## Configurations Service 2.0.3 (2022-06-28)
+[Documentation](https://docs.extrahorizon.com/extrahorizon/services/other/configurations-service) • [API Reference](https://swagger.extrahorizon.com/swagger-ui/index.html?url=https://swagger.extrahorizon.com/configurations-service/2.0.3/openapi.yaml)
+
+<details>
+<summary>Release Notes</summary>
+
+**⚒️ Improvements**
+* Internal improvements that make the service less dependent on changes in other services.
 </details>
 
 
